@@ -1,0 +1,14 @@
+# shared-state
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [shared-state](https://docs.rs/shared-state): v?, 
+
+## Docs
+
+- [shared-state site](https://shared-state.wyattau.com/)
+- [Source](https://github.com/WyattAu/shared-state)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
